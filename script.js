@@ -13,7 +13,7 @@
       hero_lead:
         "Research portfolio highlighting end-to-end robotics engineering — from dual-camera optical tactile hardware and CNC-free FDM palm mechanisms to monocular 3D/2D Gaussian Splatting, wearable Jetson depth vision, and Blackwell GPU quantization. Real-hardware captures, Isaac Lab simulations, and CAD prototypes are explicitly separated below.",
       hero_btn_demos: "Watch Live Demos",
-      hero_btn_dualtac: "DualTac Repository ↗",
+      hero_btn_projects: "Selected Projects",
       hero_btn_repos: "All Public Repos ↗",
       kpi1_label: "Real-Hardware DualTac",
       kpi1_sub: "CAM1 demesh (27.2 ms) + CAM2 3D depth & contact live viewer",
@@ -30,7 +30,9 @@
       filter_edgeai: "Edge AI & Deployment",
       badge_real: "Real Hardware",
       badge_tactile: "Visuotactile Sensing",
-      badge_oss: "Open Source",
+      badge_embargo: "Private · Academic Embargo",
+      status_embargo_demo: "Private Repo · Code Demo Upon Request",
+      status_embargo_short: "Private · Academic Embargo",
       badge_isaac: "Isaac Lab 3.0 Sim",
       badge_xl330: "CAD · XL330.stp Verified",
       badge_proto: "Active Manuscript Prototype",
@@ -77,7 +79,7 @@
       palm_fig2: "<strong>4 Grasp Modes:</strong> Palm-Scan, Parallel Pinch, Tri-Power &amp; Tripod.",
       projects_title: "Selected Research & Systems Engineering",
       projects_sub:
-        "Public repositories spanning 3D/2D Gaussian Splatting, elastomer FEM physics, wearable Jetson depth vision, legged locomotion, and Blackwell LLM quantization.",
+        "Open-source and embargoed research projects spanning 3D/2D Gaussian Splatting, elastomer FEM physics, wearable Jetson depth vision, legged locomotion, and Blackwell LLM quantization.",
       yogs_title: "YOGS — Monocular Object-Centric 3D & 2D Gaussian Splatting",
       yogs_desc:
         "Turns 26 low-cost calibrated <code>640×480</code> USB frames (<code>RMS 0.274 px</code>) into a compact <code>0.27 MB</code> relightable object PLY (<code>4,096</code> Gaussians). Full-RGB SfM / ORB-SLAM3 preserves background keypoints for pose stability while YOLO11n-seg tri-masks isolate the target object.",
@@ -142,7 +144,7 @@
       hero_lead:
         "面向导师与工程面试官的端到端机器人研究展示——涵盖共光路双目视触觉硬件、免 CNC 全 3D 打印可重构手掌、单目 3D/2D 高斯泼溅、Jetson 可穿戴深度视觉头盔及 Blackwell 显卡大模型量化部署。下文均严格区分真实硬件实拍、Isaac Lab 仿真与 CAD 工程验证。",
       hero_btn_demos: "观看实时演示",
-      hero_btn_dualtac: "DualTac 开源仓库 ↗",
+      hero_btn_projects: "查看全部项目",
       hero_btn_repos: "全部公开仓库 ↗",
       kpi1_label: "实机 DualTac 帧率",
       kpi1_sub: "CAM1 实时去网格 (27.2 ms) + CAM2 3D 触觉深度/接触在线渲染",
@@ -159,7 +161,9 @@
       filter_edgeai: "边缘 AI 与量化部署",
       badge_real: "真实硬件",
       badge_tactile: "视触觉感知",
-      badge_oss: "已开源",
+      badge_embargo: "学术保密 · 暂未开源",
+      status_embargo_demo: "闭源保密 · 面试可展示源码",
+      status_embargo_short: "学术保密（闭源）",
       badge_isaac: "Isaac Lab 3.0 仿真",
       badge_xl330: "CAD · XL330.stp 实体验证",
       badge_proto: "期刊在研原型",
@@ -206,7 +210,7 @@
       palm_fig2: "<strong>4 种抓握构型：</strong> Palm-Scan、平行对捏、三指包络与 Tripod 对指。",
       projects_title: "其他核心科研与工程项目",
       projects_sub:
-        "公开仓库覆盖单目 3D/2D 高斯泼溅、弹性体光学有限元数字孪生、Jetson 穿戴深度视觉、四足/双足 MuJoCo 强化学习及 Blackwell GPU 大模型量化服务。",
+        "涵盖开源与学术保密阶段的科研工程项目，包括单目 3D/2D 高斯泼溅、弹性体光学有限元数字孪生、Jetson 穿戴深度视觉、足式强化学习及 Blackwell 大模型量化服务。",
       yogs_title: "YOGS — 面向边缘数据稀缺的单目目标 3D / 2D 高斯泼溅",
       yogs_desc:
         "仅需低成本 USB 相机采集的 26 张标定 <code>640×480</code> 图像（<code>RMS 0.274 px</code>），即可生成 <code>0.27 MB</code> 的紧凑目标 PLY 模型（<code>4,096</code> 个高斯）。全图 SfM / ORB-SLAM3 利用背景稳健定姿，<code>YOLO11n-seg</code> 三值掩码纯净剥离目标物体。",

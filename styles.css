@@ -574,6 +574,27 @@ a:hover {
   white-space: nowrap;
 }
 
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.92rem;
+  border-radius: 9px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--proto-fg);
+  background: var(--proto-bg);
+  border: 1px solid #e9d5ff;
+  cursor: default;
+  white-space: nowrap;
+}
+
+.repo-status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
 .project-card h3 {
   margin: 0;
   font-size: 1.08rem;
