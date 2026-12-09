@@ -35,7 +35,6 @@
 
 ![DualTac Real Hardware Live Tactile Inference](assets/images/poster_dualtac_real_tactile.jpg)
 
-![DualTac Real Hardware CAM1 Demesh Across 4 Scenes](assets/images/dualtac_demesh_4scene.jpg)
 
 ---
 
