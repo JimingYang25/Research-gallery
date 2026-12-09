@@ -297,10 +297,12 @@
     } catch (_) {}
 
     if (updateUrl && window.history && window.history.replaceState) {
-      const url = new URL(window.location.href);
-      if (currentLang === 'zh') url.searchParams.set('lang', 'zh');
-      else url.searchParams.delete('lang');
-      window.history.replaceState({}, '', url.toString());
+      try {
+        const url = new URL(window.location.href);
+        if (currentLang === 'zh') url.searchParams.set('lang', 'zh');
+        else url.searchParams.delete('lang');
+        window.history.replaceState({}, '', url.toString());
+      } catch (_) {}
     }
   };
 
