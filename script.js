@@ -120,12 +120,12 @@
       td_nvfp4: "Mixed NVFP4",
       td_nvfp4_v: "−7.70 pp MMLU",
       td_int8_v: "Fails (outlier channel)",
-      stack_title: "Engineering & Research Toolkit",
+      stack_title: "Engineering Skills & Technical Stack",
       stack_sub:
-        "End-to-end workflow from FreeCAD B-Rep geometry and FDM fabrication to PyTorch perception, Isaac Lab control, and TensorRT deployment.",
-      stack1_t: "Robotics, CAD & Simulation",
-      stack2_t: "3D Vision & Visuotactile AI",
-      stack3_t: "Edge Deployment & Systems",
+        "Core software, embedded systems, robotics simulation, and high-performance inference engineering toolkit.",
+      stack1_t: "Languages, Embedded & Systems",
+      stack2_t: "AI Inference & Edge Deployment",
+      stack3_t: "Robotics, Control & Simulation",
       footer_id: "<strong>Jiming Yang</strong> · Intelligent Robotics Engineering, Xi'an Jiaotong-Liverpool University (XJTLU)",
       footer_src: "Source Repo"
     },
@@ -249,12 +249,12 @@
       td_nvfp4: "混合 NVFP4",
       td_nvfp4_v: "−7.70 pp MMLU（不推荐）",
       td_int8_v: "异常通道崩溃（不可用）",
-      stack_title: "全栈工程与科研工具链",
+      stack_title: "核心工程技能与技术栈",
       stack_sub:
-        "覆盖 FreeCAD B-Rep 参数化结构、FDM 制造、PyTorch 视觉触觉算法、Isaac Lab 控制及 TensorRT / ONNX 边缘部署的完整闭环能力。",
-      stack1_t: "机器人、CAD 与物理仿真",
-      stack2_t: "3D 视觉与视触觉感知",
-      stack3_t: "边缘部署与高性能计算",
+        "覆盖底层系统与嵌入式开发、高性能推理量化部署以及机器人控制与物理仿真的全栈工程能力。",
+      stack1_t: "编程语言、嵌入式与系统工程",
+      stack2_t: "AI 推理优化与边缘部署",
+      stack3_t: "机器人系统、控制与仿真",
       footer_id: "<strong>杨济铭 (Jiming Yang)</strong> · 西交利物浦大学 智能机器人工程",
       footer_src: "画廊源码"
     }
