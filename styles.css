@@ -31,10 +31,10 @@ html {
 
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "Noto Sans", Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", Helvetica, Arial, sans-serif;
   background: var(--bg);
   color: var(--ink);
-  line-height: 1.6;
+  line-height: 1.62;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -102,7 +102,7 @@ a:hover {
 .nav {
   display: flex;
   align-items: center;
-  gap: 1.25rem;
+  gap: 1.05rem;
   flex-wrap: wrap;
 }
 
@@ -115,6 +115,41 @@ a:hover {
 .nav a:hover {
   color: var(--ink);
   text-decoration: none;
+}
+
+/* Language Switcher */
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  background: #e9eef5;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+
+.lang-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.24rem 0.55rem;
+  border-radius: 6px;
+  cursor: pointer;
+  line-height: 1.2;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+}
+
+.lang-btn.is-active {
+  background: #ffffff;
+  color: var(--accent);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.1);
 }
 
 .nav .nav-cta {
@@ -160,17 +195,17 @@ a:hover {
 
 .hero h1 {
   margin: 0 0 0.85rem;
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-  line-height: 1.18;
+  font-size: clamp(1.75rem, 3.2vw, 2.45rem);
+  line-height: 1.2;
   letter-spacing: -0.02em;
-  max-width: 24ch;
+  max-width: 28ch;
 }
 
 .hero-lead {
   margin: 0 0 1.4rem;
   color: var(--ink-muted);
-  max-width: 78ch;
-  font-size: 1.02rem;
+  max-width: 80ch;
+  font-size: 1.01rem;
 }
 
 .hero-actions {
@@ -244,7 +279,7 @@ a:hover {
 }
 
 .kpi-val {
-  font-size: 1.45rem;
+  font-size: 1.42rem;
   font-weight: 800;
   color: var(--accent);
   letter-spacing: -0.02em;
@@ -410,13 +445,13 @@ a:hover {
   justify-content: center;
 }
 
-.video-card .media-caption {
-  flex: 1;
-}
-
 .video-card .gallery-video {
   max-height: 100%;
   object-fit: contain;
+}
+
+.video-card .media-caption {
+  flex: 1;
 }
 
 /* Details & Figure Galleries */
@@ -512,6 +547,20 @@ a:hover {
   gap: 0.8rem;
 }
 
+.project-card-wide {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.wide-left {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
 .project-top {
   display: flex;
   align-items: center;
@@ -528,7 +577,7 @@ a:hover {
 .project-card h3 {
   margin: 0;
   font-size: 1.08rem;
-  line-height: 1.3;
+  line-height: 1.32;
 }
 
 .project-desc {
@@ -556,6 +605,13 @@ a:hover {
 .yogs-media-row {
   display: grid;
   grid-template-columns: 1.45fr 1fr;
+  gap: 0.75rem;
+  margin-top: auto;
+}
+
+.dual-thumb-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
   gap: 0.75rem;
   margin-top: auto;
 }
@@ -593,7 +649,6 @@ a:hover {
 /* Quantization mini table */
 .table-wrap {
   overflow-x: auto;
-  margin-top: auto;
   border: 1px solid var(--border);
   border-radius: 9px;
 }
@@ -607,7 +662,7 @@ a:hover {
 
 .mini-table th,
 .mini-table td {
-  padding: 0.48rem 0.62rem;
+  padding: 0.52rem 0.65rem;
   border-bottom: 1px solid var(--border);
 }
 
@@ -623,29 +678,6 @@ a:hover {
 
 .row-highlight {
   background: #f0f9ff;
-}
-
-/* Subproject box */
-.subproject-box {
-  margin-top: auto;
-  padding: 0.82rem 0.95rem;
-  border-radius: 9px;
-  background: #f8fafc;
-  border: 1px solid var(--border);
-}
-
-.subproject-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  font-size: 0.88rem;
-  margin-bottom: 0.3rem;
-}
-
-.subproject-box p {
-  margin: 0;
-  font-size: 0.83rem;
-  color: var(--ink-muted);
 }
 
 /* Stack */
@@ -782,6 +814,7 @@ a:hover {
   .fig-trio,
   .fig-duo,
   .project-grid,
+  .project-card-wide,
   .stack-grid {
     grid-template-columns: 1fr;
   }
@@ -789,10 +822,11 @@ a:hover {
 
 @media (max-width: 600px) {
   .kpi-grid,
-  .yogs-media-row {
+  .yogs-media-row,
+  .dual-thumb-row {
     grid-template-columns: 1fr;
   }
   .nav {
-    gap: 0.75rem;
+    gap: 0.65rem;
   }
 }

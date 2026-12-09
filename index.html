@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jiming Yang — Robotics, Visuotactile &amp; Edge AI Research Gallery</title>
-  <meta name="description" content="Interactive research gallery by Jiming Yang (XJTLU): DualTac optical visuotactile sensor, DualTacPalm reconfigurable hand, YOGS 3D/2D Gaussian Splatting, TwinSim FEM, and LLM quantization." />
+  <meta name="description" content="Bilingual (EN/ZH) research gallery by Jiming Yang (XJTLU): DualTac optical visuotactile sensor, DualTacPalm reconfigurable hand, YOGS 3D/2D Gaussian Splatting, TwinSim FEM, T7 depth helmet, LaFengParrot, and LLM quantization." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,13 +12,17 @@
     <div class="container topbar-inner">
       <a class="brand" href="#top">
         <span class="brand-dot" aria-hidden="true"></span>
-        <span>Jiming Yang · Research Gallery</span>
+        <span data-i18n="brand">Jiming Yang · Research Gallery</span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#flagship-dualtac">DualTac</a>
-        <a href="#flagship-palm">DualTacPalm</a>
-        <a href="#projects">Projects</a>
-        <a href="#stack">Toolkit</a>
+        <a href="#flagship-dualtac" data-i18n="nav_dualtac">DualTac</a>
+        <a href="#flagship-palm" data-i18n="nav_palm">DualTacPalm</a>
+        <a href="#projects" data-i18n="nav_projects">Projects</a>
+        <a href="#stack" data-i18n="nav_stack">Toolkit</a>
+        <div id="lang-toggle" class="lang-switch" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="zh">中文</button>
+        </div>
         <a class="nav-cta" href="https://github.com/JimingYang25" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </nav>
     </div>
@@ -29,49 +33,49 @@
     <section class="hero">
       <div class="container">
         <div class="hero-eyebrow">
-          <span class="pill pill-accent">Xi'an Jiaotong-Liverpool University (XJTLU)</span>
-          <span class="pill">B.Eng. Intelligent Robotics Engineering</span>
+          <span class="pill pill-accent" data-i18n="hero_school">Xi'an Jiaotong-Liverpool University (XJTLU)</span>
+          <span class="pill" data-i18n="hero_major">B.Eng. Intelligent Robotics Engineering</span>
         </div>
-        <h1>Visuotactile Sensing, Reconfigurable Manipulation &amp; Edge AI Systems</h1>
-        <p class="hero-lead">
-          Research portfolio highlighting end-to-end robotics engineering — from dual-camera optical tactile hardware and CNC-free FDM palm mechanisms to monocular 3D/2D Gaussian Splatting and Blackwell GPU quantization. Real-hardware captures, Isaac Lab simulations, and CAD prototypes are explicitly separated below.
+        <h1 data-i18n="hero_title">Visuotactile Sensing, Reconfigurable Manipulation &amp; Edge AI Systems</h1>
+        <p class="hero-lead" data-i18n="hero_lead">
+          Research portfolio highlighting end-to-end robotics engineering — from dual-camera optical tactile hardware and CNC-free FDM palm mechanisms to monocular 3D/2D Gaussian Splatting, wearable Jetson depth vision, and Blackwell GPU quantization. Real-hardware captures, Isaac Lab simulations, and CAD prototypes are explicitly separated below.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#flagship-dualtac">Watch Live Demos</a>
-          <a class="btn btn-secondary" href="https://github.com/JimingYang25/DualTac" target="_blank" rel="noopener noreferrer">DualTac Repository ↗</a>
-          <a class="btn btn-secondary" href="https://github.com/JimingYang25" target="_blank" rel="noopener noreferrer">All Public Repos ↗</a>
+          <a class="btn btn-primary" href="#flagship-dualtac" data-i18n="hero_btn_demos">Watch Live Demos</a>
+          <a class="btn btn-secondary" href="https://github.com/JimingYang25/DualTac" target="_blank" rel="noopener noreferrer" data-i18n="hero_btn_dualtac">DualTac Repository ↗</a>
+          <a class="btn btn-secondary" href="https://github.com/JimingYang25" target="_blank" rel="noopener noreferrer" data-i18n="hero_btn_repos">All Public Repos ↗</a>
           <a class="btn btn-ghost" href="mailto:2132720978@qq.com">2132720978@qq.com</a>
         </div>
 
         <div class="kpi-grid" aria-label="Key verified metrics">
           <article class="kpi-card">
             <div class="kpi-val">22–36.7 FPS</div>
-            <div class="kpi-label">Real-Hardware DualTac</div>
-            <div class="kpi-sub">CAM1 demesh (27.2 ms) + CAM2 3D depth &amp; contact live viewer</div>
+            <div class="kpi-label" data-i18n="kpi1_label">Real-Hardware DualTac</div>
+            <div class="kpi-sub" data-i18n="kpi1_sub">CAM1 demesh (27.2 ms) + CAM2 3D depth &amp; contact live viewer</div>
           </article>
           <article class="kpi-card">
             <div class="kpi-val">0.0 mm³</div>
-            <div class="kpi-label">CAD Interference</div>
-            <div class="kpi-sub">Ø120×30 mm DualTacPalm vs. official XL330.stp (4 FDM plates)</div>
+            <div class="kpi-label" data-i18n="kpi2_label">CAD Interference</div>
+            <div class="kpi-sub" data-i18n="kpi2_sub">Ø120×30 mm DualTacPalm vs. official XL330.stp (4 FDM plates)</div>
           </article>
           <article class="kpi-card">
             <div class="kpi-val">0.27 MB</div>
-            <div class="kpi-label">Monocular 3DGS Asset</div>
-            <div class="kpi-sub">4,096 Gaussians · 24.83 dB FG PSNR from 26 USB frames (YOGS)</div>
+            <div class="kpi-label" data-i18n="kpi3_label">Monocular 3DGS Asset</div>
+            <div class="kpi-sub" data-i18n="kpi3_sub">4,096 Gaussians · 24.83 dB FG PSNR from 26 USB frames (YOGS)</div>
           </article>
           <article class="kpi-card">
             <div class="kpi-val">1.70×</div>
-            <div class="kpi-label">FP8 Serving Speedup</div>
-            <div class="kpi-sub">Qwen3-8B W8A8 on RTX 5090 Laptop · +0.26% PPL · 8.79 GiB</div>
+            <div class="kpi-label" data-i18n="kpi4_label">FP8 Serving Speedup</div>
+            <div class="kpi-sub" data-i18n="kpi4_sub">Qwen3-8B W8A8 on RTX 5090 Laptop · +0.26% PPL · 8.79 GiB</div>
           </article>
         </div>
 
         <div class="filter-bar" role="toolbar" aria-label="Filter research tracks">
-          <span class="filter-label">Filter track:</span>
-          <button class="filter-btn is-active" type="button" data-filter="all">All Work (6)</button>
-          <button class="filter-btn" type="button" data-filter="visuotactile">Visuotactile &amp; Manipulation</button>
-          <button class="filter-btn" type="button" data-filter="vision3d">3D Vision &amp; SLAM</button>
-          <button class="filter-btn" type="button" data-filter="edgeai">Edge AI &amp; Deployment</button>
+          <span class="filter-label" data-i18n="filter_label">Filter track:</span>
+          <button class="filter-btn is-active" type="button" data-filter="all" data-i18n="filter_all">All Work (7)</button>
+          <button class="filter-btn" type="button" data-filter="visuotactile" data-i18n="filter_visuotactile">Visuotactile &amp; Manipulation</button>
+          <button class="filter-btn" type="button" data-filter="vision3d" data-i18n="filter_vision3d">3D Vision &amp; SLAM</button>
+          <button class="filter-btn" type="button" data-filter="edgeai" data-i18n="filter_edgeai">Edge AI &amp; Deployment</button>
         </div>
       </div>
     </section>
@@ -82,12 +86,12 @@
         <div class="section-head">
           <div>
             <div class="badge-row">
-              <span class="badge badge-real">Real Hardware</span>
-              <span class="badge badge-cat">Visuotactile Sensing</span>
-              <span class="badge badge-code">Open Source</span>
+              <span class="badge badge-real" data-i18n="badge_real">Real Hardware</span>
+              <span class="badge badge-cat" data-i18n="badge_tactile">Visuotactile Sensing</span>
+              <span class="badge badge-code" data-i18n="badge_oss">Open Source</span>
             </div>
-            <h2>1. DualTac — Co-Located Dual-Camera Optical Visuotactile Sensor</h2>
-            <p class="section-sub">
+            <h2 data-i18n="dualtac_title">1. DualTac — Co-Located Dual-Camera Optical Visuotactile Sensor</h2>
+            <p class="section-sub" data-i18n-html="dualtac_sub">
               One compact elastomer pad observed simultaneously by a see-outside RGB camera (<code>CAM1</code>) and a see-inside 850 nm IR camera (<code>CAM2</code>) through a shared perforated 16×16 silicone/mesh stack — fusing pre-contact visual perception and dense 3D tactile deformation.
             </p>
           </div>
@@ -108,7 +112,7 @@
               preload="metadata"
             ></video>
           </div>
-          <div class="media-caption">
+          <div class="media-caption" data-i18n-html="dualtac_vid_cap">
             <strong>Real-Hardware Live Capture (22–29 FPS, 34–45 ms):</strong>
             Left-to-right panels show live <code>CAM2</code> 850 nm IR U-Net++ aperture segmentation contours, correspondence-free dense <code>Mesh Depth (0–1.5 mm)</code>, active <code>Mesh Contact</code> area (<code>359.2 mm²</code> peak frame), and interactive <code>3D Tactile Wave Map</code> reconstruction.
           </div>
@@ -116,21 +120,21 @@
 
         <div class="detail-grid">
           <div class="card spec-card">
-            <h3>Perception &amp; Hardware Highlights</h3>
+            <h3 data-i18n="dualtac_spec_title">Perception &amp; Hardware Highlights</h3>
             <ul class="bullet-list">
-              <li>
+              <li data-i18n-html="dualtac_b1">
                 <strong>See-Outside Demesh &amp; Dehaze (<code>dualtac.demesh</code>):</strong>
                 Real-time <code>BlindNAFNet</code> (<code>width=32</code>, <code>11.57M</code> params) with acrylic veiling-glare compensation runs at <code>~27.2 ms</code> (<code>~36.7 FPS</code>), suppressing mesh frequency peaks (<code>FFT@160px: 268.9 → 14.2</code>, <code>PSNR 26.01 dB</code>).
               </li>
-              <li>
+              <li data-i18n-html="dualtac_b2">
                 <strong>Occlusion-Robust Lattice Segmentation (<code>dualtac.segmentation</code>):</strong>
                 Native-resolution <code>U-Net++ / ResNet34</code> (<code>Val IoU 0.9600</code>) trained across RGB, 850 nm IR, and dark close-object occlusions.
               </li>
-              <li>
+              <li data-i18n-html="dualtac_b3">
                 <strong>Snell-Projected Dense 3D Depth &amp; 6-Axis Wrench (<code>dualtac.tactile</code>):</strong>
                 Flat-slab canonical projection onto the <code>40×40 mm</code> sensing plane feeds a correspondence-free cost-volume <code>MeshUnitDepthNet v4b</code> (<code>full_nrmse 0.0511</code>) and unified <code>DualTacMultiHeadNet v5</code> (3D traction + analytical 6-axis wrench at <code>~19.6 ms</code>).
               </li>
-              <li>
+              <li data-i18n-html="dualtac_b4">
                 <strong>DualTac v4 FDM Housing:</strong>
                 Compact <code>46.6×46.6×43.6 mm</code> envelope with <code>1.8 mm</code> walls, <code>5.0 mm</code> top gel pocket, and flush M2×10 / M3 mounting bosses.
               </li>
@@ -139,24 +143,42 @@
 
           <div class="fig-trio">
             <figure class="card fig-card">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/dualtac_demesh_4scene.jpg" data-caption="Real-hardware CAM1 BlindNAFNet v5 demeshing + true-ray acrylic dehazing across four backlit and textured scenes (raw vs. v3 vs. v5).">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/dualtac_demesh_4scene.jpg"
+                data-caption-en="Real-hardware CAM1 BlindNAFNet v5 demeshing + true-ray acrylic dehazing across four backlit and textured scenes (raw vs. v3 vs. v5)."
+                data-caption-zh="实机 CAM1 BlindNAFNet v5 去网格 + 亚克力去雾在四组背光/纹理场景下的对比（原始 vs. v3 vs. v5）。"
+              >
                 <img src="assets/images/dualtac_demesh_4scene.jpg" alt="Real hardware CAM1 demesh comparison across 4 scenes" loading="lazy" />
               </button>
-              <figcaption><strong>Real Hardware · CAM1 Demesh:</strong> Raw vs. v3 vs. BlindNAFNet v5 across 4 scenes.</figcaption>
+              <figcaption data-i18n-html="dualtac_fig1"><strong>Real Hardware · CAM1 Demesh:</strong> Raw vs. v3 vs. BlindNAFNet v5 across 4 scenes.</figcaption>
             </figure>
 
             <figure class="card fig-card">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/dualtac_v4_cad.jpg" data-caption="DualTac v4 compact housing CAD cross-section vs. v3 (46.6×46.6×43.6 mm, 1.8 mm wall, 5.0 mm pocket, M2×10 &amp; M3 mounts).">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/dualtac_v4_cad.jpg"
+                data-caption-en="DualTac v4 compact housing CAD cross-section vs. v3 (46.6×46.6×43.6 mm, 1.8 mm wall, 5.0 mm pocket, M2×10 &amp; M3 mounts)."
+                data-caption-zh="DualTac v4 紧凑外壳与 v3 截面及爆炸图对比（46.6×46.6×43.6 mm，1.8 mm 壁厚，5.0 mm 沉台，M2×10 与 M3 安装孔）。"
+              >
                 <img src="assets/images/dualtac_v4_cad.jpg" alt="DualTac v4 CAD exploded view and cross-section" loading="lazy" />
               </button>
-              <figcaption><strong>DualTac v4 CAD:</strong> v3 → v4 cross-section &amp; exploded optical stack.</figcaption>
+              <figcaption data-i18n-html="dualtac_fig2"><strong>DualTac v4 CAD:</strong> v3 → v4 cross-section &amp; exploded optical stack.</figcaption>
             </figure>
 
             <figure class="card fig-card">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/dualtac_cameras_sphere.jpg" data-caption="DualTac dual-camera simulation bridge: Far CAM1 demesh (+6.67 dB PSNR) alongside Near CAM2 warp &amp; DualTacMultiHeadNet v5 depth, contact contour, traction arrows, and Monge curvature (H, K).">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/dualtac_cameras_sphere.jpg"
+                data-caption-en="DualTac dual-camera simulation bridge: Far CAM1 demesh (+6.67 dB PSNR) alongside Near CAM2 warp &amp; DualTacMultiHeadNet v5 depth, contact contour, traction arrows, and Monge curvature (H, K)."
+                data-caption-zh="DualTac 双摄感知桥接示例：远焦 CAM1 去网格（+6.67 dB PSNR）同步近焦 CAM2 形变与 DualTacMultiHeadNet v5 深度、接触轮廓、牵引力箭头及 Monge 曲率（H, K）。"
+              >
                 <img src="assets/images/dualtac_cameras_sphere.jpg" alt="DualTac Far CAM1 demesh and Near CAM2 depth and force inference" loading="lazy" />
               </button>
-              <figcaption><strong>Dual-Stream Bridge:</strong> Far demesh + Near NN depth, traction &amp; curvature (H, K).</figcaption>
+              <figcaption data-i18n-html="dualtac_fig3"><strong>Dual-Stream Bridge:</strong> Far demesh + Near NN depth, traction &amp; curvature (H, K).</figcaption>
             </figure>
           </div>
         </div>
@@ -169,12 +191,12 @@
         <div class="section-head">
           <div>
             <div class="badge-row">
-              <span class="badge badge-sim">Isaac Lab 3.0 Sim</span>
-              <span class="badge badge-cad">CAD · XL330.stp Verified</span>
-              <span class="badge badge-proto">Active Manuscript Prototype</span>
+              <span class="badge badge-sim" data-i18n="badge_isaac">Isaac Lab 3.0 Sim</span>
+              <span class="badge badge-cad" data-i18n="badge_xl330">CAD · XL330.stp Verified</span>
+              <span class="badge badge-proto" data-i18n="badge_proto">Active Manuscript Prototype</span>
             </div>
-            <h2>2. DualTacPalm + FAIRINO FR5 — Reconfigurable Visuotactile Hand</h2>
-            <p class="section-sub">
+            <h2 data-i18n="palm_title">2. DualTacPalm + FAIRINO FR5 — Reconfigurable Visuotactile Hand</h2>
+            <p class="section-sub" data-i18n-html="palm_sub">
               An annular 9-DoF 3-finger hand surrounding the central <code>DualTac</code> palm sensor so fingers retract cleanly outside the visual cone during pre-contact scanning, then orbit and morph (<code>Parallel Pinch</code>, <code>Tri-Power</code>, <code>Tripod</code>) based on tactile curvature estimation.
             </p>
           </div>
@@ -195,7 +217,7 @@
                 preload="metadata"
               ></video>
             </div>
-            <div class="media-caption">
+            <div class="media-caption" data-i18n-html="palm_vid1_cap">
               <strong>Isaac Lab 3.0 · Closed-Loop FR5 + DualTacPalm:</strong>
               Autonomous <code>SCAN → TOUCH → MORPH → GRASP → LIFT</code> sequence showing live calibrated Far RGB stream, Near IR warp, and <code>DualTacMultiHeadNet v5</code> contact contour + Monge-patch curvature (<code>H, K</code>) triggering tripod/pinch selection.
             </div>
@@ -215,7 +237,7 @@
                 preload="metadata"
               ></video>
             </div>
-            <div class="media-caption">
+            <div class="media-caption" data-i18n-html="palm_vid2_cap">
               <strong>Isaac Lab 3.0 · Benchtop Morphology Transition:</strong>
               Standalone <code>Ø120×30 mm</code> <code>DualTacPalm</code> cycling orbital ring carriages and 180° double-sided hinges cleanly around the central <code>DualTac</code> gel pad.
             </div>
@@ -224,21 +246,21 @@
 
         <div class="detail-grid">
           <div class="card spec-card">
-            <h3>Mechanical Architecture &amp; Sim-to-CAD Verification</h3>
+            <h3 data-i18n="palm_spec_title">Mechanical Architecture &amp; Sim-to-CAD Verification</h3>
             <ul class="bullet-list">
-              <li>
+              <li data-i18n-html="palm_b1">
                 <strong>Compact Annular Drivetrain:</strong>
                 <code>Ø120×30 mm</code> chassis housing an internal <code>m=1.0 Z=108/20</code> ring gear (<code>5.40:1</code> reduction), three independent captive carriages on 683ZZ bearings &amp; PTFE glide pads, and 180° double-sided deployment hinges.
               </li>
-              <li>
+              <li data-i18n-html="palm_b2">
                 <strong>9-DoF Option A Rigid Curved Fingers:</strong>
                 Direct-drive <code>9× ROBOTIS XL330-M288-T</code> servos paired with single-piece <code>25°</code> curved fingers (45+37 mm, zero underactuated PIP joints) with recessed silicone fingertip pads.
               </li>
-              <li>
+              <li data-i18n-html="palm_b3">
                 <strong>Vendor CAD &amp; Print Readiness:</strong>
                 Parametric FreeCAD generators verified to <code>0.0 mm³</code> B-Rep interference against official <code>XL330_XC330.stp</code> solids across all extreme poses, exported to 4 Bambu Lab <code>.3mf</code> print plates and Isaac Sim <code>DualTacPalm.usd</code> / <code>FR5_DualTacPalm.usd</code>.
               </li>
-              <li>
+              <li data-i18n-html="palm_b4">
                 <strong>Differentiable Tactile Perception Bridge:</strong>
                 Real-time PyTorch Monge-patch fitting computes mean (<code>H</code>) and Gaussian (<code>K</code>) curvature directly from predicted depth maps to guide grasp-mode reconfiguration.
               </li>
@@ -247,17 +269,29 @@
 
           <div class="fig-duo">
             <figure class="card fig-card">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/palm_stage2_cad.jpg" data-caption="DualTacPalm Stage 2 CAD &amp; kinematics sheet: Ø120×30 mm stack, Z=108/20 plan view (0.0 mm³ overlap vs. XL330.stp), Option A curved finger sweep, and deployed/retracted 3D overlay.">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/palm_stage2_cad.jpg"
+                data-caption-en="DualTacPalm Stage 2 CAD &amp; kinematics sheet: Ø120×30 mm stack, Z=108/20 plan view (0.0 mm³ overlap vs. XL330.stp), Option A curved finger sweep, and deployed/retracted 3D overlay."
+                data-caption-zh="DualTacPalm Stage 2 CAD 与运动学验证图：Ø120×30 mm 堆叠、Z=108/20 内齿轮平面图（相对官方 XL330.stp 零干涉）、Option A 刚性弯指扫掠包络及展开/收纳三维叠合。"
+              >
                 <img src="assets/images/palm_stage2_cad.jpg" alt="DualTacPalm Stage 2 CAD cross-section and 3D kinematics sheet" loading="lazy" />
               </button>
-              <figcaption><strong>Stage 2 CAD &amp; Kinematics:</strong> Official XL330.stp envelope, gear plan &amp; sweep.</figcaption>
+              <figcaption data-i18n-html="palm_fig1"><strong>Stage 2 CAD &amp; Kinematics:</strong> Official XL330.stp envelope, gear plan &amp; sweep.</figcaption>
             </figure>
 
             <figure class="card fig-card">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/dualtacpalm_modes.jpg" data-caption="DualTacPalm Option A 4 grasp configurations: Mode A Palm-Scan (unobstructed DualTac FOV), Mode B Parallel Pinch, Mode C Tri-Finger Power wrap, Mode D Thumb-vs-2F Tripod.">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/dualtacpalm_modes.jpg"
+                data-caption-en="DualTacPalm Option A 4 grasp configurations: Mode A Palm-Scan (unobstructed DualTac FOV), Mode B Parallel Pinch, Mode C Tri-Finger Power wrap, Mode D Thumb-vs-2F Tripod."
+                data-caption-zh="DualTacPalm Option A 四种可重构构型：Mode A 掌心扫描（无遮挡视场）、Mode B 平行对捏、Mode C 三指包络、Mode D 拇指对二指三脚架抓握。"
+              >
                 <img src="assets/images/dualtacpalm_modes.jpg" alt="DualTacPalm four reconfigurable grasp modes" loading="lazy" />
               </button>
-              <figcaption><strong>4 Grasp Modes:</strong> Palm-Scan, Parallel Pinch, Tri-Power &amp; Tripod.</figcaption>
+              <figcaption data-i18n-html="palm_fig2"><strong>4 Grasp Modes:</strong> Palm-Scan, Parallel Pinch, Tri-Power &amp; Tripod.</figcaption>
             </figure>
           </div>
         </div>
@@ -269,8 +303,8 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Selected Research &amp; Systems Engineering</h2>
-            <p class="section-sub">Public repositories spanning 3D/2D Gaussian Splatting, elastomer FEM physics, Blackwell LLM quantization, and Jetson robotic locomotion.</p>
+            <h2 data-i18n="projects_title">Selected Research &amp; Systems Engineering</h2>
+            <p class="section-sub" data-i18n="projects_sub">Public repositories spanning 3D/2D Gaussian Splatting, elastomer FEM physics, wearable Jetson depth vision, legged locomotion, and Blackwell LLM quantization.</p>
           </div>
         </div>
 
@@ -279,29 +313,35 @@
           <article class="card project-card project-item" data-categories="vision3d edgeai">
             <div class="project-top">
               <div class="badge-row">
-                <span class="badge badge-cat">3D Vision &amp; SLAM</span>
-                <span class="badge badge-real">Real Capture</span>
+                <span class="badge badge-cat" data-i18n="badge_3dgs">3D Vision &amp; SLAM</span>
+                <span class="badge badge-real" data-i18n="badge_real_cap">Real Capture</span>
               </div>
               <a class="repo-link" href="https://github.com/JimingYang25/YOGS-solution-towards-edge-data-shortage-3D-recognition-fruitness" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
-            <h3>YOGS — Monocular Object-Centric 3D &amp; 2D Gaussian Splatting</h3>
-            <p class="project-desc">
+            <h3 data-i18n="yogs_title">YOGS — Monocular Object-Centric 3D &amp; 2D Gaussian Splatting</h3>
+            <p class="project-desc" data-i18n-html="yogs_desc">
               Turns 26 low-cost calibrated <code>640×480</code> USB frames (<code>RMS 0.274 px</code>) into a compact <code>0.27 MB</code> relightable object PLY (<code>4,096</code> Gaussians). Full-RGB SfM / ORB-SLAM3 preserves background keypoints for pose stability while YOLO11n-seg tri-masks isolate the target object.
             </p>
             <div class="metric-chips">
-              <span>24.83 dB FG PSNR</span>
-              <span>0.27 MB PLY (vs. 1.06 MB scene)</span>
-              <span>2DGS Reserved: 23.65 → 24.54 dB</span>
+              <span data-i18n="yogs_m1">24.83 dB FG PSNR</span>
+              <span data-i18n="yogs_m2">0.27 MB PLY (vs. 1.06 MB scene)</span>
+              <span data-i18n="yogs_m3">2DGS Reserved: 23.65 → 24.54 dB</span>
             </div>
             <div class="yogs-media-row">
               <figure class="fig-card compact-fig">
-                <button class="fig-btn" type="button" data-lightbox="assets/images/yogs_hero_showcase.jpg" data-caption="YOGS end-to-end pipeline: YOLO11n-seg tri-masks, 512 vs. 4,096 3DGS, SfM pose coverage, 3DGS vs. 2DGS disks, and aligned depth/normal priors.">
+                <button
+                  class="fig-btn"
+                  type="button"
+                  data-lightbox="assets/images/yogs_hero_showcase.jpg"
+                  data-caption-en="YOGS end-to-end pipeline: YOLO11n-seg tri-masks, 512 vs. 4,096 3DGS, SfM pose coverage, 3DGS vs. 2DGS disks, and aligned depth/normal priors."
+                  data-caption-zh="YOGS 端到端流程：YOLO11n-seg 三值掩码、512 与 4,096 高斯重建对比、SfM 视角覆盖、3DGS 与 2DGS 面元及深度/法线先验消融。"
+                >
                   <img src="assets/images/yogs_hero_showcase.jpg" alt="YOGS segmentation to 3DGS and 2DGS benchmark showcase" loading="lazy" />
                 </button>
               </figure>
               <figure class="fig-card compact-fig gif-fig">
                 <img src="assets/images/yogs_jar_orbit.gif" alt="YOGS segmented 4096 Gaussian jar orbit animation" loading="lazy" />
-                <figcaption>4,096 GS Orbit (0.27 MB)</figcaption>
+                <figcaption data-i18n="yogs_gif_cap">4,096 GS Orbit (0.27 MB)</figcaption>
               </figure>
             </div>
           </article>
@@ -310,109 +350,184 @@
           <article class="card project-card project-item" data-categories="visuotactile">
             <div class="project-top">
               <div class="badge-row">
-                <span class="badge badge-sim">FEM + Cycles Twin</span>
-                <span class="badge badge-cat">Visuotactile Physics</span>
+                <span class="badge badge-sim" data-i18n="badge_twinsim">FEM + Cycles Twin</span>
+                <span class="badge badge-cat" data-i18n="badge_phys">Visuotactile Physics</span>
               </div>
               <a class="repo-link" href="https://github.com/JimingYang25/TwinSim-elastomer-simulation" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
-            <h3>TwinSim — Elastomer FEM &amp; Refractive Optics Digital Twin</h3>
-            <p class="project-desc">
+            <h3 data-i18n="twinsim_title">TwinSim — Elastomer FEM &amp; Refractive Optics Digital Twin</h3>
+            <p class="project-desc" data-i18n-html="twinsim_desc">
               Physically consistent synthetic dataset generator for DualTac built on <code>pyuipc / libuipc</code> continuum mechanics and headless Blender Cycles OptiX rendering (<code>40×40×7 mm</code> silicone gel, <code>15 MPa</code> perforated elastomer film at <code>z = -0.54 mm</code>, 2 mm PMMA backing).
             </p>
             <div class="metric-chips">
-              <span>Milestones M0–M4 Verified</span>
-              <span>Snell Refraction Crosschecked</span>
-              <span>Reproducibility Audits Recorded</span>
+              <span data-i18n="twinsim_m1">Milestones M0–M4 Verified</span>
+              <span data-i18n="twinsim_m2">Snell Refraction Crosschecked</span>
+              <span data-i18n="twinsim_m3">Reproducibility Audits Recorded</span>
             </div>
             <figure class="fig-card compact-fig single-fig">
-              <button class="fig-btn" type="button" data-lightbox="assets/images/twinsim_m4_optics.jpg" data-caption="TwinSim M4 Blender Cycles OptiX refractive render: no-contact reference, tilted ellipsoid 1.0 mm indentation, and |Contact − Reference| RGB difference map.">
+              <button
+                class="fig-btn"
+                type="button"
+                data-lightbox="assets/images/twinsim_m4_optics.jpg"
+                data-caption-en="TwinSim M4 Blender Cycles OptiX refractive render: no-contact reference, tilted ellipsoid 1.0 mm indentation, and |Contact − Reference| RGB difference map."
+                data-caption-zh="TwinSim M4 Blender Cycles OptiX 折射仿真渲染：无接触参考图、倾斜椭球 1.0 mm 按压图像以及 |接触 − 参考| RGB 差分图。"
+              >
                 <img src="assets/images/twinsim_m4_optics.jpg" alt="TwinSim M4 Blender Cycles rest vs contact refractive render" loading="lazy" />
               </button>
             </figure>
           </article>
 
-          <!-- llm-quant-serve -->
-          <article class="card project-card project-item" data-categories="edgeai">
+          <!-- T7 Wearable Depth Helmet (Standalone Card) -->
+          <article class="card project-card project-item" data-categories="edgeai vision3d">
             <div class="project-top">
               <div class="badge-row">
-                <span class="badge badge-cat">LLM Quantization</span>
-                <span class="badge badge-real">Blackwell sm_120</span>
+                <span class="badge badge-real" data-i18n="badge_real">Real Hardware</span>
+                <span class="badge badge-cat">Jetson / ONNX</span>
               </div>
-              <a class="repo-link" href="https://github.com/JimingYang25/llm-quant-serve" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="repo-link" href="https://github.com/JimingYang25/T7-inspired-by-Arena-Breakout-T7" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
             </div>
-            <h3>LLM Quantize + Serve — Qwen3-8B on Single 24 GB GPU</h3>
-            <p class="project-desc">
-              Controlled quantization &amp; TensorRT-LLM serving study on RTX 5090 Laptop (24 GB). Identifies 8-bit floating-point as the fidelity floor: extreme <code>down_proj</code> activation outliers (<code>amax</code> 1152–4016) break per-tensor INT8 and degrade NVFP4 MMLU, while <code>FP8 W8A8</code> cuts VRAM by 42% and boosts serving throughput up to 1.70×.
+            <h3 data-i18n="t7_title">T7 — Wearable Near-Field Depth Vision &amp; Jetson/ONNX Helmet</h3>
+            <p class="project-desc" data-i18n-html="t7_desc">
+              Hardware wearable inspired by <em>Arena Breakout</em>'s T7 thermal goggles (Jetson Nano B01, 12 V Li-ion, buck module, USB camera, 3D head brace). Evolved from <code>Depth-Anything-V2</code> to a lightweight <code>937,227</code>-param <code>320×240</code> near-field depth network (<code>0.20–1.00 m</code>) with fixed-shape FP32 ONNX export (max abs diff <code>≤ 1.37e-4</code>, <code>15</code> unit/parity tests). Desktop validation reaches <code>54.63 FPS</code> (ORT CPU) / <code>88.33 FPS</code> (CUDA FP16); B01 board benchmarks remain clearly separated.
             </p>
-            <div class="table-wrap">
+            <div class="metric-chips">
+              <span data-i18n="t7_m1">Depth-Anything-V2 → 937K Net</span>
+              <span data-i18n="t7_m2">ONNX Opset-13 Parity ≤ 1.37e-4</span>
+              <span data-i18n="t7_m3">Desktop ORT 54.6 FPS · 15 Tests</span>
+            </div>
+            <div class="dual-thumb-row">
+              <figure class="fig-card compact-fig">
+                <button
+                  class="fig-btn"
+                  type="button"
+                  data-lightbox="assets/images/t7_hardware.jpg"
+                  data-caption-en="T7 concept target and assembled Jetson Nano B01 wearable hardware enclosure, USB camera, and head-brace rig."
+                  data-caption-zh="T7 头盔概念原型与实际装配完成的 Jetson Nano B01 穿戴式外壳、USB 相机与头戴支架实拍。"
+                >
+                  <img src="assets/images/t7_hardware.jpg" alt="T7 wearable Jetson Nano B01 helmet hardware build" loading="lazy" />
+                </button>
+              </figure>
+              <figure class="fig-card compact-fig">
+                <button
+                  class="fig-btn"
+                  type="button"
+                  data-lightbox="assets/images/t7_depth_runtime.jpg"
+                  data-caption-en="T7 monocular live depth visualization frame (Depth-Anything-V2 baseline); upgraded lightweight stack maps 0.20–1.00 m near-field depth to ONNX Runtime."
+                  data-caption-zh="T7 单目深度实时输出画面（Depth-Anything-V2 初版运行截图）；新版轻量化管线将 0.20–1.00 m 近场深度部署至 ONNX Runtime。"
+                >
+                  <img src="assets/images/t7_depth_runtime.jpg" alt="T7 live monocular depth output visualization" loading="lazy" />
+                </button>
+              </figure>
+            </div>
+          </article>
+
+          <!-- LaFengParrot -->
+          <article class="card project-card project-item" data-categories="visuotactile edgeai">
+            <div class="project-top">
+              <div class="badge-row">
+                <span class="badge badge-sim">MuJoCo RL</span>
+                <span class="badge badge-cat" data-i18n="badge_edge_bot">Edge Robotics</span>
+              </div>
+              <a class="repo-link" href="https://github.com/JimingYang25/LaFengParrot__An-Awesome-starting-point-for-your-policy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            </div>
+            <h3 data-i18n="lafe_title">LaFengParrot — 3D-Printable Jetson Locomotion Platform</h3>
+            <p class="project-desc" data-i18n-html="lafe_desc">
+              Reproducible 3D-printable desktop legged robot targeting a Jetson Orin Nano Super 8 GB. Combines a <code>10</code>-actuator floating-base MuJoCo model with a PPO residual locomotion policy around an alternating six-joint leg reference (<code>19/20</code> fixed-seed passes, <code>0.54 m</code> mean travel/20 s, strict zero cross-foot contact evaluation).
+            </p>
+            <div class="metric-chips">
+              <span data-i18n="lafe_m1">10-Actuator MuJoCo Model</span>
+              <span data-i18n="lafe_m2">PPO Residual Gait (19/20)</span>
+              <span data-i18n="lafe_m3">Jetson Orin Nano 8 GB Target</span>
+            </div>
+            <div class="dual-thumb-row">
+              <figure class="fig-card compact-fig">
+                <button
+                  class="fig-btn"
+                  type="button"
+                  data-lightbox="assets/images/lafe_mujoco.jpg"
+                  data-caption-en="LaFengParrot MuJoCo 10-actuator floating-base locomotion rollout with contact-safety monitoring."
+                  data-caption-zh="LaFengParrot MuJoCo 10 驱动器浮动基步态仿真画面与足间防碰监测。"
+                >
+                  <img src="assets/images/lafe_mujoco.jpg" alt="LaFengParrot MuJoCo locomotion simulation" loading="lazy" />
+                </button>
+              </figure>
+              <figure class="fig-card compact-fig">
+                <button
+                  class="fig-btn"
+                  type="button"
+                  data-lightbox="assets/images/lafe_exploded.jpg"
+                  data-caption-en="LaFengParrot labeled isometric CAD exploded view mapping ST3215/SC0043 servos, IMU, Orin Nano carrier, and 3D-printed shells."
+                  data-caption-zh="LaFengParrot 带 BOM 零件编号的等轴测爆炸图，涵盖 ST3215/SC0043 舵机、IMU、Orin Nano 载板与打印壳体。"
+                >
+                  <img src="assets/images/lafe_exploded.jpg" alt="LaFengParrot labeled exploded CAD assembly" loading="lazy" />
+                </button>
+              </figure>
+            </div>
+          </article>
+
+          <!-- llm-quant-serve (Full-width featured card) -->
+          <article class="card project-card project-card-wide project-item" data-categories="edgeai">
+            <div class="wide-left">
+              <div class="project-top">
+                <div class="badge-row">
+                  <span class="badge badge-cat" data-i18n="badge_quant">LLM Quantization</span>
+                  <span class="badge badge-real">Blackwell sm_120</span>
+                </div>
+                <a class="repo-link" href="https://github.com/JimingYang25/llm-quant-serve" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              </div>
+              <h3 data-i18n="llm_title">LLM Quantize + Serve — Qwen3-8B on Single 24 GB GPU</h3>
+              <p class="project-desc" data-i18n-html="llm_desc">
+                Controlled quantization &amp; TensorRT-LLM serving study on RTX 5090 Laptop (24 GB). Identifies 8-bit floating-point as the fidelity floor: extreme <code>down_proj</code> activation outliers (<code>amax</code> 1152–4016) break per-tensor INT8 and degrade NVFP4 MMLU, while <code>FP8 W8A8</code> cuts VRAM by 42% and boosts serving throughput up to 1.70×.
+              </p>
+              <div class="metric-chips">
+                <span data-i18n="llm_m1">FP8 W8A8: 8.79 GiB (−42% VRAM)</span>
+                <span data-i18n="llm_m2">1,668 tok/s @ Concurrency 32</span>
+                <span data-i18n="llm_m3">Negative Results First-Class</span>
+              </div>
+            </div>
+
+            <div class="table-wrap wide-right">
               <table class="mini-table">
                 <thead>
                   <tr>
-                    <th>Precision</th>
-                    <th>PPL (32k)</th>
-                    <th>MMLU</th>
-                    <th>Size</th>
-                    <th>Verdict</th>
+                    <th data-i18n="th_prec">Precision</th>
+                    <th data-i18n="th_ppl">PPL (32k)</th>
+                    <th data-i18n="th_mmlu">MMLU</th>
+                    <th data-i18n="th_size">Size</th>
+                    <th data-i18n="th_verdict">Verdict</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td>BF16 Oracle</td>
+                    <td data-i18n="td_bf16">BF16 Oracle</td>
                     <td>9.3190</td>
                     <td>0.626</td>
                     <td>15.26 GiB</td>
-                    <td>Baseline (44.2 tok/s @ C=1)</td>
+                    <td data-i18n="td_bf16_v">Baseline (44.2 tok/s @ C=1)</td>
                   </tr>
                   <tr class="row-highlight">
                     <td><strong>FP8 W8A8</strong></td>
                     <td><strong>9.3434 (+0.26%)</strong></td>
                     <td><strong>0.618</strong></td>
                     <td><strong>8.79 GiB</strong></td>
-                    <td><strong>1.70× (75.0) · 1,668 tok/s @ C=32</strong></td>
+                    <td><strong data-i18n="td_fp8_v">1.70× (75.0) · 1,668 tok/s @ C=32</strong></td>
                   </tr>
                   <tr>
-                    <td>Mixed NVFP4</td>
+                    <td data-i18n="td_nvfp4">Mixed NVFP4</td>
                     <td>9.4634 (+1.55%)</td>
                     <td>0.549</td>
                     <td>7.25 GiB</td>
-                    <td>−7.70 pp MMLU</td>
+                    <td data-i18n="td_nvfp4_v">−7.70 pp MMLU</td>
                   </tr>
                   <tr>
                     <td>INT8 SmoothQuant</td>
                     <td>14.0729 (+51%)</td>
                     <td>—</td>
                     <td>—</td>
-                    <td>Fails (outlier channel)</td>
+                    <td data-i18n="td_int8_v">Fails (outlier channel)</td>
                   </tr>
                 </tbody>
               </table>
-            </div>
-          </article>
-
-          <!-- LaFengParrot + T7 -->
-          <article class="card project-card project-item" data-categories="visuotactile edgeai">
-            <div class="project-top">
-              <div class="badge-row">
-                <span class="badge badge-sim">MuJoCo RL</span>
-                <span class="badge badge-cat">Edge Robotics</span>
-              </div>
-              <a class="repo-link" href="https://github.com/JimingYang25/LaFengParrot__An-Awesome-starting-point-for-your-policy" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            </div>
-            <h3>LaFengParrot &amp; Embedded Vision Builds</h3>
-            <p class="project-desc">
-              <strong>LaFengParrot:</strong> 3D-printable desktop legged robot targeting a Jetson Orin Nano Super 8 GB with a 10-actuator floating-base MuJoCo model and PPO residual locomotion policy around an alternating gait prior (<code>19/20</code> fixed-seed passes, zero cross-foot contacts, strict contact-safety harness tracking).
-            </p>
-            <div class="metric-chips">
-              <span>10-Actuator MuJoCo Model</span>
-              <span>PPO Residual Gait (19/20)</span>
-              <span>Jetson Orin Nano 8 GB Target</span>
-            </div>
-            <div class="subproject-box">
-              <div class="subproject-head">
-                <strong>T7 Thermal-Style Edge Helmet</strong>
-                <a href="https://github.com/JimingYang25/T7-inspired-by-Arena-Breakout-T7" target="_blank" rel="noopener noreferrer">Repo ↗</a>
-              </div>
-              <p>Real-time monocular depth-to-thermal HUD prototype powered by <code>Depth-Anything-V2</code>, bridging hardware BOM integration with neural depth estimation.</p>
             </div>
           </article>
         </div>
@@ -424,13 +539,13 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <h2>Engineering &amp; Research Toolkit</h2>
-            <p class="section-sub">End-to-end workflow from FreeCAD B-Rep geometry and FDM fabrication to PyTorch perception, Isaac Lab control, and TensorRT deployment.</p>
+            <h2 data-i18n="stack_title">Engineering &amp; Research Toolkit</h2>
+            <p class="section-sub" data-i18n="stack_sub">End-to-end workflow from FreeCAD B-Rep geometry and FDM fabrication to PyTorch perception, Isaac Lab control, and TensorRT deployment.</p>
           </div>
         </div>
         <div class="stack-grid">
           <div class="card stack-card">
-            <h3>Robotics, CAD &amp; Simulation</h3>
+            <h3 data-i18n="stack1_t">Robotics, CAD &amp; Simulation</h3>
             <div class="tag-cloud">
               <span>Isaac Lab 3.0 / PhysX</span>
               <span>MuJoCo / MJCF / USD</span>
@@ -442,7 +557,7 @@
             </div>
           </div>
           <div class="card stack-card">
-            <h3>3D Vision &amp; Visuotactile AI</h3>
+            <h3 data-i18n="stack2_t">3D Vision &amp; Visuotactile AI</h3>
             <div class="tag-cloud">
               <span>PyTorch CUDA</span>
               <span>3D &amp; 2D Gaussian Splatting</span>
@@ -454,12 +569,12 @@
             </div>
           </div>
           <div class="card stack-card">
-            <h3>Edge Deployment &amp; Systems</h3>
+            <h3 data-i18n="stack3_t">Edge Deployment &amp; Systems</h3>
             <div class="tag-cloud">
               <span>TensorRT &amp; TensorRT-LLM</span>
               <span>FP8 / INT8 / NVFP4 Quantization</span>
               <span>ONNX Runtime</span>
-              <span>Jetson Orin Nano 8 GB</span>
+              <span>Jetson Orin Nano / Nano B01</span>
               <span>STM32 / Embedded Linux</span>
               <span>C / C++ / Python</span>
               <span>OpenCV / UVC Dual-Camera</span>
@@ -472,12 +587,12 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <div>
+      <div data-i18n-html="footer_id">
         <strong>Jiming Yang</strong> · Intelligent Robotics Engineering, Xi'an Jiaotong-Liverpool University (XJTLU)
       </div>
       <div class="footer-links">
         <a href="https://github.com/JimingYang25" target="_blank" rel="noopener noreferrer">github.com/JimingYang25</a>
-        <a href="https://github.com/JimingYang25/Research-gallery" target="_blank" rel="noopener noreferrer">Source Repo</a>
+        <a href="https://github.com/JimingYang25/Research-gallery" target="_blank" rel="noopener noreferrer" data-i18n="footer_src">Source Repo</a>
         <a href="mailto:2132720978@qq.com">2132720978@qq.com</a>
       </div>
     </div>
