@@ -22,10 +22,10 @@
 
 | Project | Domain | Evidence Type | Headline Verified Result | Repository / Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **DualTac** | Visuotactile Sensor | **Real Hardware** + PyTorch | `22–29 FPS` live 3D depth/contact/wave map; `CAM1` demesh `27.2 ms` (`36.7 FPS`, `FFT 268.9→14.2`); `U-Net++ Val IoU 0.9600` | Private *(Academic Embargo · Demo upon request)* |
-| **DualTacPalm + FR5** | Reconfigurable Hand | **Isaac Lab 3.0 Sim** + **XL330.stp CAD** | `Ø120×30 mm` 9-DoF annular rail (`m=1.0 Z=108/20`), `0.0 mm³` B-Rep interference, `Scan → Touch (H,K) → Morph → Lift` | Private *(Active manuscript prototype)* |
+| **DualTac** | Visuotactile Sensor | **Real Hardware** + PyTorch | `22–29 FPS` live 3D depth/contact/wave map; `CAM1` demesh `27.2 ms` (`36.7 FPS`, `FFT 268.9→14.2`); `U-Net++ Val IoU 0.9600` | Private *(Academic Confidentiality)* |
+| **DualTacPalm + FR5** | Reconfigurable Hand | **Isaac Lab 3.0 Sim** + **XL330.stp CAD** | `Ø120×30 mm` 9-DoF annular rail (`m=1.0 Z=108/20`), `0.0 mm³` B-Rep interference, `Scan → Touch (H,K) → Morph → Lift` | Private *(Academic Confidentiality)* |
 | **YOGS** | 3D/2D Gaussian Splatting | **Real USB Capture** + PyTorch | `26` `640×480` frames (`RMS 0.274 px`) → `0.27 MB` (`4,096 GS`, `24.83 dB` FG PSNR) object PLY | [YOGS](https://github.com/JimingYang25/YOGS-solution-towards-edge-data-shortage-3D-recognition-fruitness) |
-| **TwinSim** | Tactile FEM + Optics | **`pyuipc` + Blender Cycles** | Physically consistent elastomer + Snell refractive optics (`40×40×7 mm` gel, `15 MPa` film at `z=-0.54 mm`), M0–M4 verified | Private *(Academic Embargo · Demo upon request)* |
+| **TwinSim** | Tactile FEM + Optics | **`pyuipc` + Blender Cycles** | Physically consistent elastomer + Snell refractive optics (`40×40×7 mm` gel, `15 MPa` film at `z=-0.54 mm`), M0–M4 verified | Private *(Academic Confidentiality)* |
 | **T7 Helmet** | Wearable Depth Vision | **Real Hardware** + **ONNX / Jetson** | `Depth-Anything-V2` → `937K` near-field depth net (`0.20–1.00 m`); FP32 ONNX parity `≤ 1.37e-4`; Desktop ORT `54.63 FPS` (`15` tests) | [T7](https://github.com/JimingYang25/T7-inspired-by-Arena-Breakout-T7) |
 | **LaFengParrot** | Legged Locomotion | **MuJoCo PPO** + 3D-Printable CAD | `10`-actuator MuJoCo PPO residual baseline (`19/20` zero cross-foot contacts, Jetson Orin Nano 8 GB target) | [LaFengParrot](https://github.com/JimingYang25/LaFengParrot__An-Awesome-starting-point-for-your-policy) |
 | **LLM Quantize + Serve** | Edge / GPU Inference | **RTX 5090 Laptop (24 GB)** | `FP8 W8A8`: `1.70×` throughput (`75.0 tok/s`, `1,668 tok/s` @ C=32), `+0.26%` PPL, `8.79 GiB`; INT8/NVFP4 failures documented | [llm-quant-serve](https://github.com/JimingYang25/llm-quant-serve) |

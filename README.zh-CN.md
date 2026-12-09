@@ -22,10 +22,10 @@
 
 | 项目 | 研究方向 | 验证载体 | 核心已验证指标 | 仓库 / 状态 |
 | :--- | :--- | :--- | :--- | :--- |
-| **DualTac** | 共光路视触觉传感器 | **真实硬件** + PyTorch | `22–29 FPS` 在线 3D 深度/接触/波形重构；`CAM1` 去网格 `27.2 ms` (`36.7 FPS`, `FFT 268.9→14.2`)；`U-Net++ Val IoU 0.9600` | 学术保密（闭源 · 面试可展示代码） |
-| **DualTacPalm + FR5** | 可重构视触觉手爪 | **Isaac Lab 3.0** + **XL330.stp CAD** | `Ø120×30 mm` 9 自由度环形齿圈 (`m=1.0 Z=108/20`)，相对官方 `XL330.stp` 零干涉 (`0.0 mm³`)，`Scan → Touch (H,K) → Morph → Lift` | 学术保密（期刊在研原型） |
+| **DualTac** | 共光路视触觉传感器 | **真实硬件** + PyTorch | `22–29 FPS` 在线 3D 深度/接触/波形重构；`CAM1` 去网格 `27.2 ms` (`36.7 FPS`, `FFT 268.9→14.2`)；`U-Net++ Val IoU 0.9600` | 学术保密 |
+| **DualTacPalm + FR5** | 可重构视触觉手爪 | **Isaac Lab 3.0** + **XL330.stp CAD** | `Ø120×30 mm` 9 自由度环形齿圈 (`m=1.0 Z=108/20`)，相对官方 `XL330.stp` 零干涉 (`0.0 mm³`)，`Scan → Touch (H,K) → Morph → Lift` | 学术保密 |
 | **YOGS** | 单目 3D/2D 高斯泼溅 | **真实 USB 采集** + PyTorch | `26` 张 `640×480` 图像 (`RMS 0.274 px`) → `0.27 MB` (`4,096 GS`, `24.83 dB` 前景 PSNR) 目标 PLY | [YOGS](https://github.com/JimingYang25/YOGS-solution-towards-edge-data-shortage-3D-recognition-fruitness) |
-| **TwinSim** | 弹性体与折射数字孪生 | **`pyuipc` + Blender Cycles** | `40×40×7 mm` 硅胶 + `15 MPa` 孔阵薄膜 (`z=-0.54 mm`)，M0–M4 物理光学一致性通过验证 | 学术保密（闭源 · 面试可展示代码） |
+| **TwinSim** | 弹性体与折射数字孪生 | **`pyuipc` + Blender Cycles** | `40×40×7 mm` 硅胶 + `15 MPa` 孔阵薄膜 (`z=-0.54 mm`)，M0–M4 物理光学一致性通过验证 | 学术保密 |
 | **T7 深度视觉头盔** | 可穿戴边缘深度感知 | **真实硬件** + **ONNX / Jetson** | `Depth-Anything-V2` → `937K` 轻量近场深度网络 (`0.20–1.00 m`)；FP32 ONNX 误差 `≤ 1.37e-4`；桌面 ORT `54.63 FPS` (`15` 项测试) | [T7](https://github.com/JimingYang25/T7-inspired-by-Arena-Breakout-T7) |
 | **LaFengParrot** | 桌面足式机器人基线 | **MuJoCo PPO** + 全打印 CAD | `10` 驱动器浮动基 MuJoCo 模型 + PPO 残差步态 (`19/20` 零足间碰撞，面向 Jetson Orin Nano 8 GB) | [LaFengParrot](https://github.com/JimingYang25/LaFengParrot__An-Awesome-starting-point-for-your-policy) |
 | **LLM Quantize + Serve** | 端侧大模型量化服务 | **RTX 5090 Laptop (24 GB)** | `FP8 W8A8`: `1.70×` 吞吐 (`75.0 tok/s`, 32 并发 `1,668 tok/s`), 困惑度 `+0.26%`, `8.79 GiB`；完整归档 INT8/NVFP4 失败原因 | [llm-quant-serve](https://github.com/JimingYang25/llm-quant-serve) |
