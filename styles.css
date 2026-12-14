@@ -403,10 +403,6 @@ a:hover {
   overflow: hidden;
 }
 
-.media-hero-card {
-  margin-bottom: 1.2rem;
-}
-
 .video-frame {
   background: #0b1120;
   line-height: 0;
@@ -426,39 +422,20 @@ a:hover {
   background: #fcfdff;
 }
 
-.video-duo {
+.evidence-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
-  margin-bottom: 1.2rem;
 }
 
-.video-card {
-  display: flex;
-  flex-direction: column;
+.evidence-demo {
+  margin: 0;
 }
 
-.video-card .video-frame {
-  aspect-ratio: 16 / 9.4;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.video-card .gallery-video {
-  max-height: 100%;
-  object-fit: contain;
-}
-
-.video-card .media-caption {
-  flex: 1;
-}
-
-/* Details & Figure Galleries */
-.detail-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 1rem;
+.evidence-description {
+  margin: 0;
+  color: var(--ink-muted);
+  font-size: 0.89rem;
 }
 
 .spec-card {
@@ -483,16 +460,8 @@ a:hover {
   color: var(--ink-muted);
 }
 
-.fig-trio {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1rem;
-}
-
-.fig-duo {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1rem;
+.evidence-list {
+  grid-template-columns: 1fr;
 }
 
 .fig-card {
@@ -830,10 +799,8 @@ a:hover {
 
 @media (max-width: 960px) {
   .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .video-duo,
+  .evidence-grid,
   .bullet-list,
-  .fig-trio,
-  .fig-duo,
   .project-grid,
   .project-card-wide,
   .stack-grid {

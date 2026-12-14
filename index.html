@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jiming Yang — Robotics, Visuotactile &amp; Edge AI Research Gallery</title>
-  <meta name="description" content="Bilingual (EN/ZH) research gallery by Jiming Yang (XJTLU): DualTac optical visuotactile sensor, DualTacPalm reconfigurable hand, YOGS 3D/2D Gaussian Splatting, TwinSim FEM, T7 depth helmet, LaFengParrot, and LLM quantization." />
-  <link rel="stylesheet" href="styles.css?v=20261209f" />
+  <meta name="description" content="Bilingual (EN/ZH) research gallery by Jiming Yang (XJTLU): DualTac tactile sensing, DualTacPalm grasping simulation, YOGS 3D/2D Gaussian Splatting, TwinSim tactile simulation, T7 depth helmet, LaFengParrot, and LLM quantization." />
+  <link rel="stylesheet" href="styles.css?v=20261214a" />
 </head>
 <body>
   <header class="topbar">
@@ -38,25 +38,25 @@
         </div>
         <h1 data-i18n="hero_title">Visuotactile Sensing, Reconfigurable Manipulation &amp; Edge AI Systems</h1>
         <p class="hero-lead" data-i18n="hero_lead">
-          Research portfolio highlighting end-to-end robotics engineering — from dual-camera optical tactile hardware and CNC-free FDM palm mechanisms to monocular 3D/2D Gaussian Splatting, wearable Jetson depth vision, and Blackwell GPU quantization. Real-hardware captures, Isaac Lab simulations, and CAD prototypes are explicitly separated below.
+          Robotics research spanning real-time tactile sensing, simulated grasping, and edge AI. Explore hardware and simulation results, then see the benchmarks and code behind the open projects.
         </p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#flagship-dualtac" data-i18n="hero_btn_demos">Watch Live Demos</a>
+          <a class="btn btn-primary" href="#flagship-dualtac" data-i18n="hero_btn_demos">Explore Research</a>
           <a class="btn btn-secondary" href="#projects" data-i18n="hero_btn_projects">Selected Projects</a>
           <a class="btn btn-secondary" href="https://github.com/JimingYang25" target="_blank" rel="noopener noreferrer" data-i18n="hero_btn_repos">All Public Repos ↗</a>
           <a class="btn btn-ghost" href="mailto:2132720978@qq.com">2132720978@qq.com</a>
         </div>
 
-        <div class="kpi-grid" aria-label="Key verified metrics">
+        <div class="kpi-grid" aria-label="Research highlights">
           <article class="kpi-card">
-            <div class="kpi-val">22–36.7 FPS</div>
-            <div class="kpi-label" data-i18n="kpi1_label">Real-Hardware DualTac</div>
-            <div class="kpi-sub" data-i18n="kpi1_sub">CAM1 demesh (27.2 ms) + CAM2 3D depth &amp; contact live viewer</div>
+            <div class="kpi-val" data-i18n="kpi1_value">Live</div>
+            <div class="kpi-label" data-i18n="kpi1_label">DualTac · Real Hardware</div>
+            <div class="kpi-sub" data-i18n="kpi1_sub">3D contact reconstruction during a hardware demonstration.</div>
           </article>
           <article class="kpi-card">
-            <div class="kpi-val">0.0 mm³</div>
-            <div class="kpi-label" data-i18n="kpi2_label">CAD Interference</div>
-            <div class="kpi-sub" data-i18n="kpi2_sub">Ø120×30 mm DualTacPalm vs. official XL330.stp (4 FDM plates)</div>
+            <div class="kpi-val" data-i18n="kpi2_value">Sim + CAD</div>
+            <div class="kpi-label" data-i18n="kpi2_label">DualTacPalm · Grasping</div>
+            <div class="kpi-sub" data-i18n="kpi2_sub">Closed-loop grasp and lift in simulation, plus CAD clearance checks.</div>
           </article>
           <article class="kpi-card">
             <div class="kpi-val">0.27 MB</div>
@@ -80,220 +80,61 @@
       </div>
     </section>
 
-    <!-- Flagship 1: DualTac -->
     <section id="flagship-dualtac" class="section project-item" data-categories="visuotactile">
       <div class="container">
         <div class="section-head">
           <div>
             <div class="badge-row">
               <span class="badge badge-real" data-i18n="badge_real">Real Hardware</span>
-              <span class="badge badge-cat" data-i18n="badge_tactile">Visuotactile Sensing</span>
-              <span class="badge badge-proto" data-i18n="badge_embargo">Academic Confidentiality</span>
+              <span class="badge badge-proto" data-i18n="badge_embargo">Research Preview</span>
             </div>
-            <h2 data-i18n="dualtac_title">1. DualTac — Co-Located Dual-Camera Optical Visuotactile Sensor</h2>
-            <p class="section-sub" data-i18n-html="dualtac_sub">
-              One compact elastomer pad observed simultaneously by a see-outside RGB camera (<code>CAM1</code>) and a see-inside 850 nm IR camera (<code>CAM2</code>) through a shared perforated 16×16 silicone/mesh stack — fusing pre-contact visual perception and dense 3D tactile deformation.
-            </p>
-          </div>
-          <span class="status-pill" data-i18n="status_embargo_demo">Private · Academic Confidentiality</span>
-        </div>
-
-        <div class="card media-hero-card">
-          <div class="video-frame video-wide">
-            <video
-              class="gallery-video"
-              src="assets/videos/dualtac_real_tactile_live.mp4"
-              poster="assets/images/poster_dualtac_real_tactile.jpg"
-              autoplay
-              loop
-              muted
-              playsinline
-              controls
-              preload="metadata"
-            ></video>
-          </div>
-          <div class="media-caption" data-i18n-html="dualtac_vid_cap">
-            <strong>Real-Hardware Live Capture (22–29 FPS, 34–45 ms):</strong>
-            Left-to-right panels show live <code>CAM2</code> 850 nm IR U-Net++ aperture segmentation contours, correspondence-free dense <code>Mesh Depth (0–1.5 mm)</code>, active <code>Mesh Contact</code> area (<code>359.2 mm²</code> peak frame), and interactive <code>3D Tactile Wave Map</code> reconstruction.
+            <h2 data-i18n="dualtac_title">1. DualTac · Real-Time Visuotactile Sensing</h2>
+            <p class="section-sub" data-i18n="dualtac_sub">A hardware prototype for estimating 3D surface deformation during contact. The project brings sensor acquisition, reconstruction, and live visualization into a single testable system.</p>
           </div>
         </div>
 
-        <div class="detail-grid">
+        <div class="evidence-grid">
+          <figure class="card evidence-demo">
+            <div class="video-frame">
+              <video class="gallery-video" src="assets/videos/dualtac_surface.mp4"
+                poster="assets/images/dualtac_surface.jpg" width="656" height="448" loop muted playsinline controls preload="none"
+                aria-labelledby="dualtac-video-caption"></video>
+            </div>
+            <figcaption id="dualtac-video-caption" class="media-caption" data-i18n="dualtac_vid_cap">Result from a live hardware capture. The reconstructed surface changes as contact is applied and released.</figcaption>
+          </figure>
           <div class="card spec-card">
-            <h3 data-i18n="dualtac_spec_title">Perception &amp; Hardware Highlights</h3>
-            <ul class="bullet-list">
-              <li data-i18n-html="dualtac_b1">
-                <strong>See-Outside Demesh &amp; Dehaze (<code>dualtac.demesh</code>):</strong>
-                Real-time <code>BlindNAFNet</code> (<code>width=32</code>, <code>11.57M</code> params) with acrylic veiling-glare compensation runs at <code>~27.2 ms</code> (<code>~36.7 FPS</code>), suppressing mesh frequency peaks (<code>FFT@160px: 268.9 → 14.2</code>, <code>PSNR 26.01 dB</code>).
-              </li>
-              <li data-i18n-html="dualtac_b2">
-                <strong>Occlusion-Robust Lattice Segmentation (<code>dualtac.segmentation</code>):</strong>
-                Native-resolution <code>U-Net++ / ResNet34</code> (<code>Val IoU 0.9600</code>) trained across RGB, 850 nm IR, and dark close-object occlusions.
-              </li>
-              <li data-i18n-html="dualtac_b3">
-                <strong>Snell-Projected Dense 3D Depth &amp; 6-Axis Wrench (<code>dualtac.tactile</code>):</strong>
-                Flat-slab canonical projection onto the <code>40×40 mm</code> sensing plane feeds a correspondence-free cost-volume <code>MeshUnitDepthNet v4b</code> (<code>full_nrmse 0.0511</code>) and unified <code>DualTacMultiHeadNet v5</code> (3D traction + analytical 6-axis wrench at <code>~19.6 ms</code>).
-              </li>
-              <li data-i18n-html="dualtac_b4">
-                <strong>DualTac v4 FDM Housing:</strong>
-                Compact <code>46.6×46.6×43.6 mm</code> envelope with <code>1.8 mm</code> walls, <code>5.0 mm</code> top gel pocket, and flush M2×10 / M3 mounting bosses.
-              </li>
+            <h3 data-i18n="dualtac_checks">Hardware Validation</h3>
+            <ul class="bullet-list evidence-list">
+              <li data-i18n="dualtac_pipeline">Integrated sensing, 3D contact reconstruction, and live visualization on the prototype.</li>
+              <li data-i18n="dualtac_tests">Compared image restoration across backlit and textured scenes, and checked the reconstruction output during live contact tests.</li>
             </ul>
-          </div>
-
-          <div class="fig-trio">
-            <figure class="card fig-card">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/dualtac_demesh_4scene.jpg"
-                data-caption-en="Real-hardware CAM1 BlindNAFNet v5 demeshing + true-ray acrylic dehazing across four backlit and textured scenes (raw vs. v3 vs. v5)."
-                data-caption-zh="实机 CAM1 BlindNAFNet v5 去网格 + 亚克力去雾在四组背光/纹理场景下的对比（原始 vs. v3 vs. v5）。"
-              >
-                <img src="assets/images/dualtac_demesh_4scene.jpg" alt="Real hardware CAM1 demesh comparison across 4 scenes" loading="lazy" />
-              </button>
-              <figcaption data-i18n-html="dualtac_fig1"><strong>Real Hardware · CAM1 Demesh:</strong> Raw vs. v3 vs. BlindNAFNet v5 across 4 scenes.</figcaption>
-            </figure>
-
-            <figure class="card fig-card">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/dualtac_v4_cad.jpg"
-                data-caption-en="DualTac v4 compact housing CAD cross-section vs. v3 (46.6×46.6×43.6 mm, 1.8 mm wall, 5.0 mm pocket, M2×10 &amp; M3 mounts)."
-                data-caption-zh="DualTac v4 紧凑外壳与 v3 截面及爆炸图对比（46.6×46.6×43.6 mm，1.8 mm 壁厚，5.0 mm 沉台，M2×10 与 M3 安装孔）。"
-              >
-                <img src="assets/images/dualtac_v4_cad.jpg" alt="DualTac v4 CAD exploded view and cross-section" loading="lazy" />
-              </button>
-              <figcaption data-i18n-html="dualtac_fig2"><strong>DualTac v4 CAD:</strong> v3 → v4 cross-section &amp; exploded optical stack.</figcaption>
-            </figure>
-
-            <figure class="card fig-card">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/dualtac_cameras_sphere.jpg"
-                data-caption-en="DualTac dual-camera simulation bridge: Far CAM1 demesh (+6.67 dB PSNR) alongside Near CAM2 warp &amp; DualTacMultiHeadNet v5 depth, contact contour, traction arrows, and Monge curvature (H, K)."
-                data-caption-zh="DualTac 双摄感知桥接示例：远焦 CAM1 去网格（+6.67 dB PSNR）同步近焦 CAM2 形变与 DualTacMultiHeadNet v5 深度、接触轮廓、牵引力箭头及 Monge 曲率（H, K）。"
-              >
-                <img src="assets/images/dualtac_cameras_sphere.jpg" alt="DualTac Far CAM1 demesh and Near CAM2 depth and force inference" loading="lazy" />
-              </button>
-              <figcaption data-i18n-html="dualtac_fig3"><strong>Dual-Stream Bridge:</strong> Far demesh + Near NN depth, traction &amp; curvature (H, K).</figcaption>
-            </figure>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Flagship 2: DualTacPalm -->
     <section id="flagship-palm" class="section section-alt project-item" data-categories="visuotactile">
       <div class="container">
         <div class="section-head">
           <div>
             <div class="badge-row">
-              <span class="badge badge-sim" data-i18n="badge_isaac">Isaac Lab 3.0 Sim</span>
-              <span class="badge badge-cad" data-i18n="badge_xl330">CAD · XL330.stp Verified</span>
-              <span class="badge badge-proto" data-i18n="badge_proto">Active Manuscript Prototype</span>
+              <span class="badge badge-sim" data-i18n="badge_isaac">Isaac Lab Simulation</span>
+              <span class="badge badge-cad" data-i18n="badge_cad_check">CAD Verification</span>
+              <span class="badge badge-proto" data-i18n="badge_embargo">Research Preview</span>
             </div>
-            <h2 data-i18n="palm_title">2. DualTacPalm + FAIRINO FR5 — Reconfigurable Visuotactile Hand</h2>
-            <p class="section-sub" data-i18n-html="palm_sub">
-              An annular 9-DoF 3-finger hand surrounding the central <code>DualTac</code> palm sensor so fingers retract cleanly outside the visual cone during pre-contact scanning, then orbit and morph (<code>Parallel Pinch</code>, <code>Tri-Power</code>, <code>Tripod</code>) based on tactile curvature estimation.
-            </p>
+            <h2 data-i18n="palm_title">2. DualTacPalm · Reconfigurable Grasping</h2>
+            <p class="section-sub" data-i18n="palm_sub">Investigates how contact feedback can guide grasp selection. The work combines closed-loop simulation with mechanical clearance checks.</p>
           </div>
         </div>
-
-        <div class="video-duo">
-          <article class="card video-card">
-            <div class="video-frame">
-              <video
-                class="gallery-video"
-                src="assets/videos/dualtacpalm_fr5_visuotactile_demo.mp4"
-                poster="assets/images/poster_fr5_visuotactile.jpg"
-                autoplay
-                loop
-                muted
-                playsinline
-                controls
-                preload="metadata"
-              ></video>
-            </div>
-            <div class="media-caption" data-i18n-html="palm_vid1_cap">
-              <strong>Isaac Lab 3.0 · Closed-Loop FR5 + DualTacPalm:</strong>
-              Autonomous <code>SCAN → TOUCH → MORPH → GRASP → LIFT</code> sequence showing live calibrated Far RGB stream, Near IR warp, and <code>DualTacMultiHeadNet v5</code> contact contour + Monge-patch curvature (<code>H, K</code>) triggering tripod/pinch selection.
-            </div>
+        <div class="evidence-grid">
+          <article class="card spec-card">
+            <h3 data-i18n="palm_sim_title">Closed-Loop Simulation</h3>
+            <p class="evidence-description" data-i18n="palm_sim_desc">The simulated arm uses contact feedback to adapt its grasp and completes a lift in the demonstrated task.</p>
           </article>
-
-          <article class="card video-card">
-            <div class="video-frame">
-              <video
-                class="gallery-video"
-                src="assets/videos/dualtacpalm_morphing_modes.mp4"
-                poster="assets/images/poster_palm_morphing.jpg"
-                autoplay
-                loop
-                muted
-                playsinline
-                controls
-                preload="metadata"
-              ></video>
-            </div>
-            <div class="media-caption" data-i18n-html="palm_vid2_cap">
-              <strong>Isaac Lab 3.0 · Benchtop Morphology Transition:</strong>
-              Standalone <code>Ø120×30 mm</code> <code>DualTacPalm</code> cycling orbital ring carriages and 180° double-sided hinges cleanly around the central <code>DualTac</code> gel pad.
-            </div>
+          <article class="card spec-card">
+            <h3 data-i18n="palm_cad_title">Mechanical Verification</h3>
+            <p class="evidence-description" data-i18n="palm_cad_desc">Checked component envelopes and motion clearance at the tested CAD poses.</p>
           </article>
-        </div>
-
-        <div class="detail-grid">
-          <div class="card spec-card">
-            <h3 data-i18n="palm_spec_title">Mechanical Architecture &amp; Sim-to-CAD Verification</h3>
-            <ul class="bullet-list">
-              <li data-i18n-html="palm_b1">
-                <strong>Compact Annular Drivetrain:</strong>
-                <code>Ø120×30 mm</code> chassis housing an internal <code>m=1.0 Z=108/20</code> ring gear (<code>5.40:1</code> reduction), three independent captive carriages on 683ZZ bearings &amp; PTFE glide pads, and 180° double-sided deployment hinges.
-              </li>
-              <li data-i18n-html="palm_b2">
-                <strong>9-DoF Option A Rigid Curved Fingers:</strong>
-                Direct-drive <code>9× ROBOTIS XL330-M288-T</code> servos paired with single-piece <code>25°</code> curved fingers (45+37 mm, zero underactuated PIP joints) with recessed silicone fingertip pads.
-              </li>
-              <li data-i18n-html="palm_b3">
-                <strong>Vendor CAD &amp; Print Readiness:</strong>
-                Parametric FreeCAD generators verified to <code>0.0 mm³</code> B-Rep interference against official <code>XL330_XC330.stp</code> solids across all extreme poses, exported to 4 Bambu Lab <code>.3mf</code> print plates and Isaac Sim <code>DualTacPalm.usd</code> / <code>FR5_DualTacPalm.usd</code>.
-              </li>
-              <li data-i18n-html="palm_b4">
-                <strong>Differentiable Tactile Perception Bridge:</strong>
-                Real-time PyTorch Monge-patch fitting computes mean (<code>H</code>) and Gaussian (<code>K</code>) curvature directly from predicted depth maps to guide grasp-mode reconfiguration.
-              </li>
-            </ul>
-          </div>
-
-          <div class="fig-duo">
-            <figure class="card fig-card">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/palm_stage2_cad.jpg"
-                data-caption-en="DualTacPalm Stage 2 CAD &amp; kinematics sheet: Ø120×30 mm stack, Z=108/20 plan view (0.0 mm³ overlap vs. XL330.stp), Option A curved finger sweep, and deployed/retracted 3D overlay."
-                data-caption-zh="DualTacPalm Stage 2 CAD 与运动学验证图：Ø120×30 mm 堆叠、Z=108/20 内齿轮平面图（相对官方 XL330.stp 零干涉）、Option A 刚性弯指扫掠包络及展开/收纳三维叠合。"
-              >
-                <img src="assets/images/palm_stage2_cad.jpg" alt="DualTacPalm Stage 2 CAD cross-section and 3D kinematics sheet" loading="lazy" />
-              </button>
-              <figcaption data-i18n-html="palm_fig1"><strong>Stage 2 CAD &amp; Kinematics:</strong> Official XL330.stp envelope, gear plan &amp; sweep.</figcaption>
-            </figure>
-
-            <figure class="card fig-card">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/dualtacpalm_modes.jpg"
-                data-caption-en="DualTacPalm Option A 4 grasp configurations: Mode A Palm-Scan (unobstructed DualTac FOV), Mode B Parallel Pinch, Mode C Tri-Finger Power wrap, Mode D Thumb-vs-2F Tripod."
-                data-caption-zh="DualTacPalm Option A 四种可重构构型：Mode A 掌心扫描（无遮挡视场）、Mode B 平行对捏、Mode C 三指包络、Mode D 拇指对二指三脚架抓握。"
-              >
-                <img src="assets/images/dualtacpalm_modes.jpg" alt="DualTacPalm four reconfigurable grasp modes" loading="lazy" />
-              </button>
-              <figcaption data-i18n-html="palm_fig2"><strong>4 Grasp Modes:</strong> Palm-Scan, Parallel Pinch, Tri-Power &amp; Tripod.</figcaption>
-            </figure>
-          </div>
         </div>
       </div>
     </section>
@@ -304,7 +145,7 @@
         <div class="section-head">
           <div>
             <h2 data-i18n="projects_title">Selected Research &amp; Systems Engineering</h2>
-            <p class="section-sub" data-i18n="projects_sub">Open-source and embargoed research projects spanning 3D/2D Gaussian Splatting, elastomer FEM physics, wearable Jetson depth vision, legged locomotion, and Blackwell LLM quantization.</p>
+            <p class="section-sub" data-i18n="projects_sub">Selected projects in 3D reconstruction, tactile simulation, wearable depth vision, legged locomotion, and LLM inference.</p>
           </div>
         </div>
 
@@ -347,34 +188,20 @@
           </article>
 
           <!-- TwinSim -->
-          <article class="card project-card project-item" data-categories="visuotactile">
+          <article id="twinsim" class="card project-card project-item" data-categories="visuotactile">
             <div class="project-top">
               <div class="badge-row">
-                <span class="badge badge-sim" data-i18n="badge_twinsim">FEM + Cycles Twin</span>
-                <span class="badge badge-cat" data-i18n="badge_phys">Visuotactile Physics</span>
+                <span class="badge badge-sim" data-i18n="badge_twinsim">Digital Twin</span>
               </div>
-              <span class="repo-status" data-i18n="status_embargo_short">Private · Academic Confidentiality</span>
+              <span class="repo-status" data-i18n="status_embargo_short">Research Preview</span>
             </div>
-            <h3 data-i18n="twinsim_title">TwinSim — Elastomer FEM &amp; Refractive Optics Digital Twin</h3>
-            <p class="project-desc" data-i18n-html="twinsim_desc">
-              Physically consistent synthetic dataset generator for DualTac built on <code>pyuipc / libuipc</code> continuum mechanics and headless Blender Cycles OptiX rendering (<code>40×40×7 mm</code> silicone gel, <code>15 MPa</code> perforated elastomer film at <code>z = -0.54 mm</code>, 2 mm PMMA backing).
-            </p>
+            <h3 data-i18n="twinsim_title">TwinSim · Digital Twin for Tactile Sensing</h3>
+            <p class="project-desc" data-i18n="twinsim_desc">Combines deformation simulation and optical rendering to produce synthetic tactile observations. Compares contact and no-contact outputs and cross-checks the optical model.</p>
             <div class="metric-chips">
-              <span data-i18n="twinsim_m1">Milestones M0–M4 Verified</span>
-              <span data-i18n="twinsim_m2">Snell Refraction Crosschecked</span>
-              <span data-i18n="twinsim_m3">Reproducibility Audits Recorded</span>
+              <span data-i18n="twinsim_m1">Deformation Simulation</span>
+              <span data-i18n="twinsim_m2">Optical Cross-Check</span>
+              <span data-i18n="twinsim_m3">Synthetic Observations</span>
             </div>
-            <figure class="fig-card compact-fig single-fig">
-              <button
-                class="fig-btn"
-                type="button"
-                data-lightbox="assets/images/twinsim_m4_optics.jpg"
-                data-caption-en="TwinSim M4 Blender Cycles OptiX refractive render: no-contact reference, tilted ellipsoid 1.0 mm indentation, and |Contact − Reference| RGB difference map."
-                data-caption-zh="TwinSim M4 Blender Cycles OptiX 折射仿真渲染：无接触参考图、倾斜椭球 1.0 mm 按压图像以及 |接触 − 参考| RGB 差分图。"
-              >
-                <img src="assets/images/twinsim_m4_optics.jpg" alt="TwinSim M4 Blender Cycles rest vs contact refractive render" loading="lazy" />
-              </button>
-            </figure>
           </article>
 
           <!-- T7 Wearable Depth Helmet (Standalone Card) -->
@@ -610,6 +437,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261209f"></script>
+  <script src="script.js?v=20261214a"></script>
 </body>
 </html>
