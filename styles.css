@@ -432,6 +432,24 @@ a:hover {
   margin: 0;
 }
 
+.palm-demos {
+  margin-bottom: 1rem;
+}
+
+.palm-demos .video-frame {
+  aspect-ratio: 16 / 9;
+}
+
+.palm-demos .gallery-video {
+  height: 100%;
+  object-fit: contain;
+}
+
+.palm-demos .media-caption strong {
+  display: block;
+  margin-bottom: 0.2rem;
+}
+
 .evidence-description {
   margin: 0;
   color: var(--ink-muted);

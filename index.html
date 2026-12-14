@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Jiming Yang — Robotics, Visuotactile &amp; Edge AI Research Gallery</title>
   <meta name="description" content="Bilingual (EN/ZH) research gallery by Jiming Yang (XJTLU): DualTac tactile sensing, DualTacPalm grasping simulation, YOGS 3D/2D Gaussian Splatting, TwinSim tactile simulation, T7 depth helmet, LaFengParrot, and LLM quantization." />
-  <link rel="stylesheet" href="styles.css?v=20261214a" />
+  <link rel="stylesheet" href="styles.css?v=20261214b" />
 </head>
 <body>
   <header class="topbar">
@@ -126,16 +126,34 @@
             <p class="section-sub" data-i18n="palm_sub">Investigates how contact feedback can guide grasp selection. The work combines closed-loop simulation with mechanical clearance checks.</p>
           </div>
         </div>
-        <div class="evidence-grid">
-          <article class="card spec-card">
-            <h3 data-i18n="palm_sim_title">Closed-Loop Simulation</h3>
-            <p class="evidence-description" data-i18n="palm_sim_desc">The simulated arm uses contact feedback to adapt its grasp and completes a lift in the demonstrated task.</p>
-          </article>
-          <article class="card spec-card">
-            <h3 data-i18n="palm_cad_title">Mechanical Verification</h3>
-            <p class="evidence-description" data-i18n="palm_cad_desc">Checked component envelopes and motion clearance at the tested CAD poses.</p>
-          </article>
+        <div class="evidence-grid palm-demos">
+          <figure class="card evidence-demo">
+            <div class="video-frame">
+              <video class="gallery-video" src="assets/videos/dualtacpalm_fr5_visuotactile_demo.mp4?v=20261214b"
+                width="1280" height="754" loop muted playsinline controls preload="metadata"
+                aria-labelledby="palm-grasp-caption"></video>
+            </div>
+            <figcaption class="media-caption">
+              <strong id="palm-grasp-caption" data-i18n="palm_sim_title">Closed-Loop Simulation</strong>
+              <span data-i18n="palm_sim_desc">The simulated arm uses contact feedback to adapt its grasp and completes a lift in the demonstrated task.</span>
+            </figcaption>
+          </figure>
+          <figure class="card evidence-demo">
+            <div class="video-frame">
+              <video class="gallery-video" src="assets/videos/dualtacpalm_morphing_modes.mp4?v=20261214b"
+                width="1280" height="720" loop muted playsinline controls preload="metadata"
+                aria-labelledby="palm-morph-caption"></video>
+            </div>
+            <figcaption class="media-caption">
+              <strong id="palm-morph-caption" data-i18n="palm_morph_title">Grasp Configuration Changes</strong>
+              <span data-i18n="palm_morph_desc">A standalone simulation of the hand switching between grasp configurations.</span>
+            </figcaption>
+          </figure>
         </div>
+        <article class="card spec-card">
+          <h3 data-i18n="palm_cad_title">Mechanical Verification</h3>
+          <p class="evidence-description" data-i18n="palm_cad_desc">Checked component envelopes and motion clearance at the tested CAD poses.</p>
+        </article>
       </div>
     </section>
 
@@ -437,6 +455,6 @@
     </div>
   </div>
 
-  <script src="script.js?v=20261214a"></script>
+  <script src="script.js?v=20261214b"></script>
 </body>
 </html>
